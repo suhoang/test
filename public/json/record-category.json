@@ -1,0 +1,22 @@
+[
+  {
+    "id": "morning",
+    "title": "Morning",
+    "icon": "/icons/icon_knife.svg"
+  },
+  {
+    "id": "lunch",
+    "title": "Lunch",
+    "icon": "/icons/icon_knife.svg"
+  },
+  {
+    "id": "dinner",
+    "title": "Dinner",
+    "icon": "/icons/icon_knife.svg"
+  },
+  {
+    "id": "snack",
+    "title": "Snack",
+    "icon": "/icons/icon_cup.svg"
+  }
+]

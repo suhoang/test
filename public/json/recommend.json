@@ -1,0 +1,74 @@
+[
+  {
+    "id": 1,
+    "categoryId": "column",
+    "image": "/images/recommend/col1.jpg",
+    "date": "2021-05-17",
+    "time": "23:25",
+    "title": "魚を食べて賢くカラダも元気に！知っておきたい魚を食べるメリット",
+    "tags": ["魚料理", "栄養", "DHA"]
+  },
+  {
+    "id": 2,
+    "categoryId": "column",
+    "image": "/images/recommend/col2.jpg",
+    "date": "2021-05-17",
+    "time": "23:25",
+    "title": "魚を食べて健康を維持！日常に取り入れたい簡単レシピ",
+    "tags": ["健康", "レシピ", "DHA"]
+  },
+  {
+    "id": 3,
+    "categoryId": "diet",
+    "image": "/images/recommend/col3.jpg",
+    "date": "2021-05-17",
+    "time": "23:25",
+    "title": "魚を食べて効率よくダイエット！脂質バランスの重要性",
+    "tags": ["ダイエット", "脂質", "DHA"]
+  },
+  {
+    "id": 4,
+    "categoryId": "diet",
+    "image": "/images/recommend/col4.jpg",
+    "date": "2021-05-17",
+    "time": "23:25",
+    "title": "運動と食事の両立で理想のカラダへ！魚の力を活用しよう",
+    "tags": ["運動", "食事", "DHA"]
+  },
+  {
+    "id": 5,
+    "categoryId": "beauty",
+    "image": "/images/recommend/col21.jpg",
+    "date": "2021-05-17",
+    "time": "23:25",
+    "title": "肌の健康を保つ秘密！魚に含まれる美容成分とは？",
+    "tags": ["美容", "栄養", "DHA"]
+  },
+  {
+    "id": 6,
+    "categoryId": "beauty",
+    "image": "/images/recommend/col22.jpg",
+    "date": "2021-05-17",
+    "time": "23:25",
+    "title": "内側から輝く美しさを！魚のチカラでスキンケア",
+    "tags": ["スキンケア", "美容", "DHA"]
+  },
+  {
+    "id": 7,
+    "categoryId": "health",
+    "image": "/images/recommend/col23.jpg",
+    "date": "2021-05-17",
+    "time": "23:25",
+    "title": "毎日の健康に！魚を取り入れた食生活のすすめ",
+    "tags": ["健康", "食生活", "DHA"]
+  },
+  {
+    "id": 8,
+    "categoryId": "health",
+    "image": "/images/recommend/col24.jpg",
+    "date": "2021-05-17",
+    "time": "23:25",
+    "title": "魚を食べると心も体も元気に！その科学的根拠とは",
+    "tags": ["健康", "科学", "DHA"]
+  }
+]

@@ -1,0 +1,58 @@
+[
+  {
+    "id": 1,
+    "categoryId": "morning",
+    "category": "Morning",
+    "image": "/images/meals/m01.jpg",
+    "date": "05-21"
+  },
+  {
+    "id": 2,
+    "categoryId": "lunch",
+    "category": "Lunch",
+    "image": "/images/meals/l03.jpg",
+    "date": "05-21"
+  },
+  {
+    "id": 3,
+    "categoryId": "dinner",
+    "category": "Dinner",
+    "image": "/images/meals/d01.jpg",
+     "date": "05-21"
+  },
+  {
+    "id": 4,
+    "categoryId": "snack",
+    "category": "Snack",
+    "image": "/images/meals/l01.jpg",
+    "date": "05-21"
+  },
+  {
+    "id": 5,
+    "categoryId": "morning",
+    "category": "Morning",
+    "image": "/images/meals/m01.jpg",
+    "date": "05-20"
+  },
+  {
+    "id": 6,
+    "categoryId": "lunch",
+    "category": "Lunch",
+    "image": "/images/meals/l02.jpg",
+    "date": "05-20"
+  },
+  {
+    "id": 7,
+    "categoryId": "dinner",
+    "category": "Dinner",
+    "image": "/images/meals/d02.jpg",
+     "date": "05-20"
+  },
+  {
+    "id": 8,
+    "categoryId": "snack",
+    "category": "Snack",
+    "image": "/images/meals/s01.jpg",
+    "date": "05-20"
+  }
+]

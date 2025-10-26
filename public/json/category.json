@@ -1,0 +1,22 @@
+[
+  {
+    "id": "column",
+    "titleEn": "RECOMMENDED COLUMN",
+    "titleJp": "オススメ"
+  },
+  {
+    "id": "diet",
+    "titleEn": "RECOMMENDED DIET",
+    "titleJp": "ダイエット"
+  },
+  {
+    "id": "beauty",
+    "titleEn": "RECOMMENDED BEAUTY",
+    "titleJp": "美容"
+  },
+  {
+    "id": "health",
+    "titleEn": "RECOMMENDED HEALTH",
+    "titleJp": "健康"
+  }
+]
